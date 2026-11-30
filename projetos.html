@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="static/css/header.css" />
   <link rel="stylesheet" href="static/css/footer.css" />
   <link rel="stylesheet" href="static/css/projetos.css" />
+  <link rel="stylesheet" href="static/css/desafios.css" />
 </head>
 
 <body>
@@ -94,7 +95,24 @@
 
               <div class="proj-modal-secao" id="modalAtuacaoBloco">
                 <div class="proj-modal-secao-titulo">Minha atuação</div>
-                <p id="modalAtuacao"></p>
+                <div id="modalAtuacao"></div>
+              </div>
+
+              <!-- Soft skills: só aparecem nos projetos que têm esses campos -->
+              <div class="proj-modal-secao" id="modalDesafiosBloco">
+                <div class="proj-modal-secao-titulo">Desafios e soft skills</div>
+                <div id="modalDesafios"></div>
+              </div>
+
+              <div class="proj-modal-secao" id="modalEvolucaoBloco">
+                <div class="proj-modal-secao-titulo">Minha evolução</div>
+                <p id="modalEvolucao"></p>
+                <ul class="proj-modal-atuacao-lista" id="modalMarcos"></ul>
+              </div>
+
+              <div class="proj-modal-secao" id="modalDiferenteBloco">
+                <div class="proj-modal-secao-titulo">O que eu faria diferente</div>
+                <ul class="proj-modal-atuacao-lista" id="modalDiferente"></ul>
               </div>
 
             </div>
@@ -227,6 +245,56 @@
   function youtubeThumb(embedUrl) {
     const m = embedUrl.match(/embed\/([^?]+)/);
     return m ? 'https://img.youtube.com/vi/' + m[1] + '/hqdefault.jpg' : '';
+  }
+
+  /* ── Desafios, evolução e autocrítica (campos opcionais) ─────────── */
+  function criarEl(tag, classe, texto) {
+    const el = document.createElement(tag);
+    if (classe) el.className = classe;
+    if (texto) el.textContent = texto;
+    return el;
+  }
+
+  function renderSoftSkills(p) {
+    const desafios = p.desafios || [];
+    const lista = document.getElementById('modalDesafios');
+    lista.innerHTML = '';
+
+    desafios.forEach(function(d, i) {
+      const item = criarEl('details', 'proj-desafio');
+      item.open = i === 0; /* só o primeiro começa aberto */
+      item.appendChild(criarEl('summary', '', d.titulo));
+
+      [['Dificuldade', d.dificuldade], ['O que fiz', d.acao],
+       ['O que não foi feito', d.naoRealizado], ['Aprendizado', d.aprendizado]]
+        .forEach(function(par) {
+          if (!par[1]) return;
+          const linha = criarEl('p');
+          linha.appendChild(criarEl('strong', '', par[0] + ': '));
+          linha.appendChild(document.createTextNode(par[1]));
+          item.appendChild(linha);
+        });
+
+      const tags = criarEl('div', 'proj-desafio-skills');
+      (d.softSkills || []).forEach(function(s) { tags.appendChild(criarEl('span', 'tag', s)); });
+      item.appendChild(tags);
+      lista.appendChild(item);
+    });
+
+    document.getElementById('modalDesafiosBloco').style.display = desafios.length ? '' : 'none';
+
+    document.getElementById('modalEvolucao').textContent = p.evolucao || '';
+    document.getElementById('modalEvolucaoBloco').style.display = p.evolucao ? '' : 'none';
+
+    const marcos = document.getElementById('modalMarcos');
+    marcos.innerHTML = '';
+    (p.evolucaoMarcos || []).forEach(function(t) { marcos.appendChild(criarEl('li', '', t)); });
+
+    const diferente = p.fariaDiferente || [];
+    const ul = document.getElementById('modalDiferente');
+    ul.innerHTML = '';
+    diferente.forEach(function(t) { ul.appendChild(criarEl('li', '', t)); });
+    document.getElementById('modalDiferenteBloco').style.display = diferente.length ? '' : 'none';
   }
 
   /* ── App principal ───────────────────────────────────────────────── */
@@ -523,6 +591,8 @@
       } else {
         atuacaoBloco.style.display = 'none';
       }
+
+      renderSoftSkills(p);
 
       /* Stack como chips */
       document.getElementById('modalStack').innerHTML =

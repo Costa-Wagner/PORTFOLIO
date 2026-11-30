@@ -1,9 +1,11 @@
 . Botão subir ao topo
+. atribuir https://wagner-costa.vercel.app/ ao meu "nome" no Navbar
 
 > SOBRE
     . 
 
 > PROJETOS
+    . *** REGRAVAR proj SIGNA por conta do som ***
     . Rever se tds projetos tem minha atuação (DevTeam...Full...PO) no modal
     . AINDA ESTÁ MUITO SIMPLES
     . proj do mesmo semestre não obedece a ordem do projetos-data.js, ex. proj acadêmico
@@ -12,8 +14,7 @@
     . ao sair do modal imagens/vídeo, sai direto do modal projetos. corrigir p q fique ainda dentro do modal proj aberto
     . Modal, Minha Atuação, incluir ao lado do título, minha atuação de fato no proj, não como bullets
     . (mobile):
-        . modal ainda não responsivo
-        . categorias na mesma linha 
+        . MODAL · Imagens: ao abrir as imagens, esta fica muito pequena. Se der p abrir similar como se vê o site no mobile
 
 > EXPERTISE
     . incluir campo de formação

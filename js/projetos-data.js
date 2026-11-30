@@ -25,6 +25,103 @@ const projetos = [
 
   // ── API ────────────────────────────────────────────────────────────────
   {
+    slug:        'janosys-v3',
+    nome:        'Janos Log',
+    subtitulo:   'Controle de Disponibilidade e Gamificação de Motoristas Agregados',
+    periodo:     '2º sem 2026',
+    semestre:    '3º sem · DSM',
+    categoria:   'api',
+    funcao:      'Product Owner',
+    stack:       ['Java', 'Spring MVC', 'Microsserviços', 'React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'JWT', 'Jira', 'GitHub'],
+    empresa:     'Newe Logística Integrada · SJC/SP',
+    metodologia: 'Scrum · Jira',
+    descricao:   'Plataforma web para controlar a disponibilidade dos motoristas agregados e apoiar a gerência na análise de rentabilidade e utilização da frota, desenvolvida em três sprints com um parceiro real.',
+    problema:    'A transportadora precisava identificar com rapidez quais motoristas agregados estavam disponíveis, quais eram mais utilizados e quais operações davam melhor retorno. Um dos incômodos era o contato repetido de operadores diferentes com o mesmo motorista para solicitar um frete.',
+    solucao:     'Consulta e alteração de status dos motoristas, fila por tempo de espera, filtro por tipo de veículo, importação de cadastro e manifestos via CSV, login com perfis Gerência e Operacional, ranking mensal de rentabilidade e dashboards operacionais.',
+    atuacao: [
+      'Product Owner',
+      'Conduzi a comunicação com o cliente e traduzi as necessidades dele em histórias de usuário',
+      'Levantei necessidades em visita presencial à empresa, conversando com o gerente e um operador',
+      'Defini, priorizei e revisei o backlog a cada mudança de entendimento',
+      'Apresentei as histórias nas Sprint Plannings, detalhando a necessidade de cada uma',
+      'Documentei regras de negócio, critérios de aceite e pontos em aberto no PRD',
+      'Criei resumo do PRD, gabarito de testes e material de apresentação para a Sprint Review',
+      'Estruturei a página da organização no GitHub, reunindo projetos, integrantes e funções',
+      'Acompanhei as entregas via Jira',
+      'Validei os incrementos a cada sprint',
+    ],
+    desafios: [
+    {
+        titulo:       'Novas exigências e uma Sprint 1 reformulada no meio do caminho',
+        dificuldade:  'Na mudança de semestre, os novos professores passaram a exigir um nível de detalhe bem diferente, e foi quando conheci o PRD. O Scrum Master e eu tivemos dificuldade para entender e elaborar o que era pedido, e as primeiras histórias ficaram simples demais.',
+        acao:         'Reformulamos a Sprint 1 em andamento, revisamos as entregas, passamos parte para a Sprint 2 e realinhamos o time. A partir daí, detalhei valores, critérios de ordenação e de aceite nas histórias.',
+        naoRealizado: 'A Sprint 1 não saiu como planejada: houve atraso e parte do escopo foi postergada.',
+        aprendizado:  'Entender o que se exige antes de planejar, e corrigir a rota cedo, mesmo que custe um atraso.',
+        softSkills:   ['Adaptabilidade', 'Abertura a feedback', 'Humildade para revisar'],
+      },
+      {
+        titulo:       'Comunicação interna sem rotina',
+        dificuldade:  'Houve má comunicação, atrasos ao longo do projeto e ausências em algumas reuniões. Não fizemos reunião diária.',
+        acao:         'Usei as Sprint Plannings para apresentar e detalhar as histórias, e cada desenvolvedor escolhia a sua e confirmava o entendimento.',
+        naoRealizado: 'Não implantamos a daily nem outro ponto de acompanhamento frequente.',
+        aprendizado:  'Planejar bem não basta: sem acompanhamento curto, os problemas aparecem tarde.',
+        softSkills:   ['Autocrítica', 'Comunicação', 'Responsabilidade compartilhada'],
+      },
+      {
+        titulo:       'Compromisso e entregas de última hora',
+        dificuldade:  'Antes da Sprint 1, um pedido simples para a página do grupo já não foi atendido. Nas sprints, havia tarefa confirmada como entendida, mas iniciada tarde, com a dificuldade informada só perto do prazo e entrega nos últimos minutos, sem testes.',
+        acao:         'No pedido inicial, cobrei duas vezes e depois formalizei o descumprimento à equipe. Nas sprints, o Scrum Master definia prazos e fazia cobranças.',
+        naoRealizado: 'O padrão se repetiu em todas as sprints. Não tomamos uma medida mais firme sobre a composição ou a divisão do trabalho.',
+        aprendizado:  'Confirmar o entendimento não garante a execução. É preciso pedir evidência de progresso cedo e combinar consequências desde o início.',
+        softSkills:   ['Gestão de conflitos', 'Firmeza', 'Colaboração com o Scrum Master'],
+      },
+      {
+        titulo:       'Indicador sem dado disponível e sem resposta do cliente',
+        dificuldade:  'A utilização prevista no desafio dependia de "dias disponíveis", que a empresa não controlava, e a pergunta sobre a fórmula ficou sem resposta.',
+        acao:         'Adotei como critério o número de manifestos no mês, mantendo as classes alta, intermediária e baixa que vinham do cliente.',
+        naoRealizado: 'A fórmula não foi validada pelo cliente, e as histórias de utilização depois entraram em standby.',
+        aprendizado:  'Decidir com informação incompleta, deixando claro que a decisão foi da equipe.',
+        softSkills:   ['Tomada de decisão', 'Pensamento crítico', 'Transparência'],
+      },
+      {
+        titulo:       'Cliente com respostas muito demoradas',
+        dificuldade:  'A demora foi tão grande que, em certo momento, eu enviava perguntas quase por formalidade, sem contar com o retorno.',
+        acao:         'Fomos à empresa e conversamos com o gerente e um operador. Detalhamos as dores já citadas e identificamos informações relevantes que não tinham sido mencionadas.',
+        naoRealizado: 'A comunicação à distância não se regularizou, e nem todas as perguntas tiveram resposta.',
+        aprendizado:  'Quando um canal não funciona, é preciso mudar de abordagem. Observar a operação revela o que um questionário não alcança.',
+        softSkills:   ['Proatividade', 'Escuta ativa', 'Visão de produto'],
+      },
+      {
+        titulo:       'Escopo maior que o tempo da Sprint 3',
+        dificuldade:  'A sprint era curta, com prazo de entrega em 20/11, margem para testes e atrasos recorrentes no histórico.',
+        acao:         'Priorizei a rentabilidade, retirei a exportação do escopo e coloquei as telas de utilização em standby.',
+        naoRealizado: 'Exportação dos rankings e telas de utilização.',
+        aprendizado:  'Priorizar também é dizer "agora não" e preferir uma entrega incompleta e honesta a uma inflada.',
+        softSkills:   ['Priorização', 'Negociação', 'Gestão de expectativas'],
+      },
+    ],
+    evolucao: 'Comecei o semestre sem conhecer o PRD. Ao longo das sprints, passei de histórias simples demais a uma documentação detalhada e criei materiais de apoio para a equipe entender, desenvolver e conferir o que era esperado. Hoje me sinto muito mais preparado para conduzir um projeto, com seus prazos, exigências e necessidades do cliente.',
+    evolucaoMarcos: [
+      'Implantação do PRD: evolução no documento da Sprint 2 para a Sprint 3, mais detalhado e específico para dar clareza ao time',
+      'Resumo do PRD, feito por iniciativa própria, para auxiliar e facilitar ainda mais o entendimento da equipe',
+      'Gabarito de resultados esperados: após a carga dos arquivos CSV, quais valores deveriam aparecer nos gráficos e rankings, como referência para o desenvolvimento e os testes',
+      'Documento simples e objetivo para apresentar as entregas ao cliente na Sprint Review',
+    ],
+    fariaDiferente: [
+      'Combinar desde o início uma reunião diária curta',
+      'Buscar o contato presencial com o cliente logo no começo',
+      'Pedir uma prévia de cada tarefa no meio da sprint, já com testes previstos',
+      'Definir com a equipe e o Scrum Master o que acontece quando um combinado não é cumprido',
+    ],
+    imagem:      ['assets//images/projects/api/3/proj-3.0-api.png'],
+    video:       'https://www.youtube.com/embed/a2Lrat-5O1Y',
+    links: {
+      github: 'https://github.com/janosys-Log',
+      deploy: 'https://github.com/Janosys-Log',
+    },
+  },
+  
+  {
     slug:        'janosys-v2',
     nome:        'JanoSys SIGNA',
     subtitulo:   'Sistema Integrado de Gestão de Normas Aeronáuticas',
@@ -46,8 +143,8 @@ const projetos = [
       'Criei o sistema de favoritos com filtro dedicado e isolamento de dados por usuário',
       'Desenvolvi a marca d\'água dinâmica em PDF (usuário, data e hora), aplicada como overlay em mosaico para rastreabilidade de downloads',
     ],
-    imagem:      ['assets//images/projects/api/2/proj-2.0-api.png','assets//images/projects/api/2/proj-2.1-api.png','assets//images/projects/api/2/proj-2.2-api.png',],
-    video:       'assets/images/projects/api/2/proj-2.v-api.mp4',
+    imagem:      ['assets/images/projects/api/2/proj-2.0-api.png','assets//images/projects/api/2/proj-2.1-api.png','assets//images/projects/api/2/proj-2.2-api.png',],
+    video:       'https://www.youtube.com/embed/a2Lrat-5O1Y',
     links: {
       github: 'https://github.com/Costa-Wagner/Janosys-Project-1-Akaer',
       deploy: 'https://janosys-aeroespacial.vercel.app/',
@@ -76,7 +173,7 @@ const projetos = [
       'Validei os incrementos a cada sprint',
     ],
     imagem:      'assets/images/projects/api/1/proj-1-api.png',
-    video:       'assets/images/projects/api/1/proj-1.v-api.mp4',
+    video:       'https://www.youtube.com/embed/iUWg10RGYAQ',
     links: {
       github: 'https://github.com/Costa-Wagner/Janosys-Project',
       deploy: 'https://janosysapi1.vercel.app/',
@@ -107,7 +204,7 @@ const projetos = [
       'Testes manuais de integração',
     ],
     imagem:      ['assets/images/projects/academicos/3/proj-3.0-aerocode.png', 'assets/images/projects/academicos/3/proj-3.1-aerocode.png', 'assets/images/projects/academicos/3/proj-3.2-aerocode.png', 'assets/images/projects/academicos/3/proj-3.3-aerocode.png'],
-    video:       'assets/images/projects/academicos/3/proj-3.v-aerocode.mp4',
+    video:       'https://www.youtube.com/embed/hr7UN-8pPmA',
     links: {
       github: 'https://github.com/Costa-Wagner/aerocode',
       deploy: 'https://aerocode-beta.vercel.app/',
@@ -115,7 +212,7 @@ const projetos = [
   },
 
     {
-    slug:        'portfolio crud',
+    slug:        'portfolio-crud',
     nome:        'Portfólio',
     subtitulo:   'Site Portfólio (CRUD)',
     periodo:     '1º sem 2026',
@@ -139,7 +236,7 @@ const projetos = [
       'Integrei o frontend ao backend em Flask, consumindo as rotas GET/POST/PUT/DELETE para persistir os dados nas 4 tabelas do MySQL',
     ],
     imagem:      ['assets/images/projects/academicos/4/proj-4.1-portfcrud.png', 'assets/images/projects/academicos/4/proj-4.2-portfcrud.png', 'assets/images/projects/academicos/4/proj-4.3-portfcrud.png', 'assets/images/projects/academicos/4/proj-4.4-portfcrud.png'],
-    video:       'assets/images/projects/academicos/4/proj-4.v-portfcrud.mp4',
+    video:       'https://www.youtube.com/embed/-XGX9te-w4Q',
     links: {
       github: 'https://github.com/Costa-Wagner/Portfolio-Terminal',
       deploy: 'https://portfolio3-wagner.vercel.app/',
@@ -147,7 +244,7 @@ const projetos = [
   },
 
   {
-    slug:        'aerocode cli',
+    slug:        'aerocode-cli',
     nome:        'Aerocode CLI',
     subtitulo:   'Sistema de Linha de Comando para Gestão de Produção de Aeronaves',
     periodo:     '1º sem 2026',
@@ -167,7 +264,7 @@ const projetos = [
       'Testes manuais',
     ],
     imagem:      ['assets/images/projects/academicos/2/proj-2.0-aerocode.cli.png', 'assets/images/projects/academicos/2/proj-2.1-aerocode.cli.png'],
-    video:       'assets/images/projects/academicos/2/proj-2.v-aerocode.cli.mp4',
+    video:       'https://www.youtube.com/embed/l6B5oA-0Cyk',
     links: {
       github: 'https://github.com/Costa-Wagner/AV1',
       deploy: '',
@@ -190,7 +287,7 @@ const projetos = [
     solucao:     'Site estático multi-página com CSS modular, navbar responsiva, seção de projetos com modal, timeline de eventos e página de CV para impressão.',
     atuacao:     'Desenvolvimento integral: estrutura HTML, estilização CSS modular, lógica JS vanilla e deploy via Vercel.',
     imagem:      ['assets/images/projects/academicos/1/proj-1.0-portf.png', 'assets/images/projects/academicos/1/proj-1.1-portf.png', 'assets/images/projects/academicos/1/proj-1.2-portf.png'],
-    video:       'assets/images/projects/academicos/1/proj-1.v-portf.mp4',
+    video:       'https://www.youtube.com/embed/OpyDxC6MNm4',
     links: {
       github: 'https://github.com/Costa-Wagner/portfolio-estatico',
       deploy: 'https://portfolio-wagner-nu.vercel.app',
@@ -228,7 +325,7 @@ const projetos = [
   {
     slug:        'pessoal-portfolio',
     nome:        'Portfólio',
-    subtitulo:   'Portfólio Gamer',
+    subtitulo:   'Portfólio Game',
     periodo:     '1º sem 2026',
     semestre:    '',
     categoria:   'pessoal',
@@ -246,7 +343,7 @@ const projetos = [
       'Optei conscientemente por manter o escopo estático (sem CRUD/backend), por ser um projeto pessoal paralelo à proposta da disciplina',
     ],
     imagem:      ['assets/images/projects/pessoais/1/proj-1.1-portfgame.png', 'assets/images/projects/pessoais/1/proj-1.2-portfgame.png', 'assets/images/projects/pessoais/1/proj-1.3-portfgame.png'],
-    video:       'assets/images/projects/pessoais/1/proj-1.v-portfgame.mp4',
+    video:       'https://www.youtube.com/embed/PDrNeBiwwUs',
     links: {
       github: 'https://github.com/Costa-Wagner/portfolio-game',
       deploy: 'https://portfolio-game-pi-seven.vercel.app/',

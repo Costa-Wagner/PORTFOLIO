@@ -1,0 +1,10 @@
+/* Desafios e soft skills — herda as cores do tema do site */
+.proj-desafio {
+  border: 1px solid rgba(128, 128, 128, .35);
+  border-radius: 8px;
+  padding: .6rem .8rem;
+  margin-bottom: .5rem;
+}
+.proj-desafio summary { cursor: pointer; font-weight: 600; }
+.proj-desafio p { margin: .5rem 0 0; }
+.proj-desafio-skills { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .6rem; }
